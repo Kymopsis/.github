@@ -9,6 +9,7 @@ and a step-by-step guide.
 
 🌐 [kymopsis.com](https://kymopsis.com/?utm_source=github&utm_medium=org_profile&utm_campaign=org_readme)
 · 📥 [Downloads (datasheets, guides)](https://kymopsis.com/downloads/?utm_source=github&utm_medium=org_profile&utm_campaign=org_readme)
+· 🧮 [Free RF and radar calculators](https://kymopsis.com/tools/?utm_source=github&utm_medium=org_profile&utm_campaign=org_readme)
 · 📡 [Radar Base web app and guide](https://radar.kymopsis.com)
 · ▶️ [YouTube](https://www.youtube.com/@kymopsis)
 
@@ -21,6 +22,13 @@ and a step-by-step guide.
 | [**radar-auto-lock**](https://github.com/Kymopsis/radar-auto-lock) | Locks your PC when you walk away and wakes it when you come back, as a USB or Bluetooth keyboard. No camera, no app | ESP32-S3, 60 GHz radar (either board) | "Presence, wall mount" application on either: [AiP sensor](https://kymopsis.com/product/60ghz-aip-gesture-radar-development-kit/?attribute_application=Presence%2C+wall+mount&utm_source=github&utm_medium=org_profile&utm_campaign=radar-auto-lock) · [PCB-antenna DIY board](https://kymopsis.com/product/60ghz-ceiling-presence-radar-development-kit/?attribute_edition=DIY+board&attribute_application=Presence%2C+wall+mount&utm_source=github&utm_medium=org_profile&utm_campaign=radar-auto-lock) |
 
 More projects are on the way. Watch this organization to get notified.
+
+## Free calculators and reference code
+
+| Project | What it answers | Try it in a browser |
+|---|---|---|
+| [**rf-math**](https://github.com/Kymopsis/rf-math) | RF bench and radar formulas in dependency-free JavaScript with tests: VSWR and return loss, dBm to watts, cable loss, attenuator pads, waveguide cutoff, free-space path loss, antenna far field, FMCW, radar equation, array beamwidth | [12 free calculators with live plots](https://kymopsis.com/tools/?utm_source=github&utm_medium=org_profile&utm_campaign=rf-math) |
+| [**radar-basics-sim**](https://github.com/Kymopsis/radar-basics-sim) | Python FMCW radar simulator with one worked example per chapter: beat frequency, range-Doppler maps, angle of arrival, MIMO virtual arrays, CFAR, MUSIC | [FMCW](https://kymopsis.com/tools/fmcw-radar-calculator/?utm_source=github&utm_medium=org_profile&utm_campaign=radar-basics-sim) · [radar range equation](https://kymopsis.com/tools/radar-range-equation-calculator/?utm_source=github&utm_medium=org_profile&utm_campaign=radar-basics-sim) · [angle resolution](https://kymopsis.com/tools/radar-angle-resolution-calculator/?utm_source=github&utm_medium=org_profile&utm_campaign=radar-basics-sim) · [Radar Principles series](https://kymopsis.com/series/radar-principles/?utm_source=github&utm_medium=org_profile&utm_campaign=radar-basics-sim) |
 
 ## Getting help
 
